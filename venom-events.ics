@@ -1,0 +1,179 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Venom Speedball//Event Feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venom Speedball Events
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:venom-1793290008805@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:NGXL Barn Yard Brawl February 20th-21st\, 2027
+LOCATION:Bartow Substitute\, 2695 Old Villa Rica Rd\, Powder Springs\, GA 30127
+DESCRIPTION:League: NGXL\nEvent page: https://pbleagues.com/event/9515\nDiscord: https://discord.com/channels/1437890903522934917/1565528706791899220\nRegistration closes: 2027-02-13
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1794845388289@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:NXL Tampa Bay Open March 11th\, 2027
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:League: NXL\nEvent page: https://www.nxlpaintball.com/\nDiscord: https://discord.com/channels/1437890903522934917/1571921970973376572
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1794845388290@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270503
+SUMMARY:NXL Mid-Atlantic Open April 29th\, 2027
+LOCATION:Venue not published\, Philadelphia\, PA - address not published
+DESCRIPTION:League: NXL\nEvent page: https://www.nxlpaintball.com/\nDiscord: https://discord.com/channels/1437890903522934917/1571922020961230975
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1794845388291@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:NXL Midwest Open June 24th\, 2027
+LOCATION:Joyce Park\, 25 Joe Nuxhall Way\, Hamilton\, OH 45014
+DESCRIPTION:League: NXL\nEvent page: https://www.nxlpaintball.com/\nDiscord: https://discord.com/channels/1437890903522934917/1571922045212692610
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1794845388292@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:NXL Lone Star Open September 16th\, 2027
+LOCATION:Audubon Sports Park\, 720 W Oates Rd\, Garland\, TX 75043
+DESCRIPTION:League: NXL\nEvent page: https://www.nxlpaintball.com/\nDiscord: https://discord.com/channels/1437890903522934917/1571922081644290190
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1794845388293@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271115
+SUMMARY:NXL World Cup November 10th\, 2027
+LOCATION:Venue not published\, Kissimmee\, FL - address not published
+DESCRIPTION:League: NXL\nEvent page: https://www.nxlpaintball.com/\nDiscord: https://discord.com/channels/1437890903522934917/1571922700262449183
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1794847650374@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Black Ops Cosmic Konvicts Brawl December 18th\, 2026
+LOCATION:Black Ops Paintball\, 2112 River Rd\, Fayetteville\, NC 28312
+DESCRIPTION:League: Special Events\nEvent page: https://www.facebook.com/events/1018573187900755/\nDiscord: https://discord.com/channels/1437890903522934917/1571931064505606356
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796249455885@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:USXBL CK Shootout February 26th\, 2027
+LOCATION:Venue not published\, Texas - address not published
+DESCRIPTION:League: USXBL\nEvent page: https://www.instagram.com/p/DgdJf_xhmd_/\nDiscord: https://discord.com/channels/1437890903522934917/1577810139715600548
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796734799251@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:AXL HK Hostile Takeover April 10th\, 2027
+LOCATION:Palmetto Hills Paintball\, 1481 Anderson Rd S\, Rock Hill\, SC 29730
+DESCRIPTION:League: AXL\nEvent page: https://pbleagues.com/event/9605\nDiscord: https://discord.com/channels/1437890903522934917/1579848484855615531\nRegistration closes: 2027-04-04
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796734799252@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270809
+SUMMARY:AXL Defy Invitational August 7th\, 2027
+LOCATION:Palmetto Hills Paintball\, 1481 Anderson Rd S\, Rock Hill\, SC 29730
+DESCRIPTION:League: AXL\nEvent page: https://pbleagues.com/event/9607\nDiscord: https://discord.com/channels/1437890903522934917/1579848505974063234\nRegistration closes: 2027-08-01
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796734799253@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271010
+SUMMARY:AXL King of the Carolina's the RYVL Cup October 8th\, 2027
+LOCATION:Black Ops Paintball & Airsoft Park\, 4324 US-501\, Conway\, SC 29526
+DESCRIPTION:League: AXL\nEvent page: https://pbleagues.com/event/9608\nDiscord: https://discord.com/channels/1437890903522934917/1579848523283697744\nRegistration closes: 2027-10-02
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796736480871@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Tryouts Day 1
+LOCATION:Xtreme Park Adventures (XPA)\, Durham\, NC\, Sat\, Jan 23 - 12 PM to 4 PM
+DESCRIPTION:Discord: https://discord.com/channels/1437890903522934917/1579852055630192650
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796736480872@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Tryouts Day 2
+LOCATION:Xtreme Park Adventures (XPA)\, Durham\, NC\, Sun\, Jan 24 - 12 PM to 4 PM
+DESCRIPTION:Discord: https://discord.com/channels/1437890903522934917/1579852061091299379
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796736480873@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:21 Blackjack
+LOCATION:Xtreme Park Adventures (XPA)\, Durham\, NC\, Sat\, Jan 30 - start time to be announced
+DESCRIPTION:Discord: https://discord.com/channels/1437890903522934917/1579852066489245789
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796907628727@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:C3XL #1 April 24th\, 2027
+LOCATION:Palmetto Hills Paintball\, 1481 Anderson Rd S\, Rock Hill\, SC 29730
+DESCRIPTION:League: C3XL\nEvent page: https://pbleagues.com/event/9638\nDiscord: https://discord.com/channels/1437890903522934917/1580574211385073775\nRegistration closes: 2027-04-21
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796907628728@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:C3XL #2 June 5th\, 2027
+LOCATION:Palmetto Hills Paintball\, 1481 Anderson Rd S\, Rock Hill\, SC 29730
+DESCRIPTION:League: C3XL\nEvent page: https://pbleagues.com/event/9639\nDiscord: https://discord.com/channels/1437890903522934917/1580574245589622988\nRegistration closes: 2027-06-02
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796907628729@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:C3XL #3 July 17th\, 2027
+LOCATION:Command Decisions Wargames Center\, 84 Reganswood Dr\, Taylorsville\, NC 28681
+DESCRIPTION:League: C3XL\nEvent page: https://pbleagues.com/event/9640\nDiscord: https://discord.com/channels/1437890903522934917/1580574281467699263\nRegistration closes: 2027-07-14
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796907628730@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:C3XL #4 August 28th\, 2027
+LOCATION:Black Ops Paintball\, 2112 River Rd\, Fayetteville\, NC 28312
+DESCRIPTION:League: C3XL\nEvent page: https://pbleagues.com/event/9641\nDiscord: https://discord.com/channels/1437890903522934917/1580574317954207787\nRegistration closes: 2027-08-25
+END:VEVENT
+BEGIN:VEVENT
+UID:venom-1796907628731@venomspeedball
+DTSTAMP:20261210T144413Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:C3XL Carolina's Cup October 23rd\, 2027
+LOCATION:Palmetto Hills Paintball\, 1481 Anderson Rd S\, Rock Hill\, SC 29730
+DESCRIPTION:League: C3XL\nEvent page: https://pbleagues.com/event/9642\nDiscord: https://discord.com/channels/1437890903522934917/1580574355031720088\nRegistration closes: 2027-10-20
+END:VEVENT
+END:VCALENDAR
